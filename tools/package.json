@@ -1,0 +1,21 @@
+{
+  "name": "coding-swarm-runtime-tools",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "CLI tools for Coding Swarm agents",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "rebuild": "npm run clean && npm run build"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
